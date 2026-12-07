@@ -4,10 +4,7 @@
 import os
 from pathlib import Path
 
-LINE = (
-    "My cat is called WiFi because he only connects in one exact chair, "
-    "usually at 3 a.m., and drops out when guests arrive."
-)
+LINE = 'His name is Password, because I have to change him every time he sits on the keyboard.'
 
 
 def main() -> None:
